@@ -1,5 +1,5 @@
 
-# VetCare
+# DogTorCat
 
 Veterinary Clinic Management System
 
